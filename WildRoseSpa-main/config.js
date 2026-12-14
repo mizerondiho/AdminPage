@@ -16,7 +16,7 @@ const SITE = {
     },
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Wild+Rose+Spa+Body+Rub+Massage+Edmonton",
     directionsUrl: "https://www.google.com/maps/search/?api=1&query=Wild+Rose+Spa+Body+Rub+Massage+Edmonton",
-    hoursStatus: "Operating hours subject to confirmation."
+    hoursStatus: "Please call to ask about current availability."
   },
   mapEmbedUrl: "https://www.google.com/maps?q=Wild+Rose+Spa+Body+Rub+Massage+Edmonton&z=13&output=embed",
   navigation: [
