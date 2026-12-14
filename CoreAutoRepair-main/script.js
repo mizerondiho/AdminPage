@@ -4,6 +4,11 @@
 
   const business = SITE.business;
   const inquiry = SITE.forms.serviceInquiry;
+  document.title = business.name + " | Edmonton Fine Jewellery";
+  const description = document.querySelector('meta[name="description"]');
+  if (description) {
+    description.content = business.name + " creates custom jewellery and provides jewellery repair and gemstone services in Edmonton. Call " + business.phone + ".";
+  }
   const phoneDigits = business.phone.replace(/\D/g, "");
   const tel = "tel:+1" + phoneDigits.replace(/^1/, "");
   const addressLines = [
@@ -73,7 +78,7 @@
       brandLogo.hidden = true;
     };
   }
-  setText("header-phone", business.phone);
+  setText("header-phone", "Appointment Inquiry");
   setText("inquiry-phone", "Prefer to call? " + business.phone);
   setText("contact-phone", business.phone);
   setText("footer-phone", business.phone);
@@ -112,7 +117,7 @@
   setText("hero-eyebrow", SITE.hero.eyebrow);
   setText("hero-heading", SITE.hero.heading);
   setText("hero-description", SITE.hero.description);
-  setImage("hero-image", SITE.hero.image, "Automotive mechanic working in a repair workshop");
+  setImage("hero-image", SITE.hero.image, "Handcrafted gold ring with gemstone detail");
   const primary = document.getElementById("hero-primary");
   const secondary = document.getElementById("hero-secondary");
   primary.textContent = SITE.hero.primaryButton.label;
@@ -136,6 +141,10 @@
     trustGrid.appendChild(card);
   });
 
+  setText("services-eyebrow", SITE.jewellery.eyebrow);
+  setText("services-heading", SITE.jewellery.heading);
+  setText("services-description", SITE.jewellery.description);
+
   const serviceGrid = document.getElementById("service-grid");
   serviceGrid.replaceChildren();
   (SITE.services || []).forEach(service => {
@@ -143,7 +152,7 @@
     card.className = "service-card";
     const image = document.createElement("img");
     image.src = service.image;
-    image.alt = service.title + " automotive service";
+    image.alt = service.title;
     image.loading = "lazy";
     const copy = document.createElement("div");
     copy.className = "service-card-copy";
@@ -159,7 +168,12 @@
   setText("about-eyebrow", SITE.about.eyebrow);
   setText("about-heading", SITE.about.heading);
   setText("about-description", SITE.about.description);
-  setImage("about-image", SITE.about.image, "Mechanic inspecting a vehicle in the workshop");
+  setImage("about-image", SITE.about.image, "Jewellery-making tools and gemstone design");
+  const aboutButton = document.getElementById("about-button");
+  if (aboutButton) {
+    aboutButton.textContent = SITE.about.buttonLabel;
+    aboutButton.href = SITE.about.buttonDestination;
+  }
 
   setText("inquiry-title", inquiry.title);
   setText("inquiry-description", inquiry.description);
@@ -258,7 +272,7 @@
   if (SITE.mapEmbedUrl) {
     const map = document.createElement("iframe");
     map.src = SITE.mapEmbedUrl;
-    map.title = "Map showing Core Auto Repair";
+    map.title = "Map showing Elegance Goldsmith";
     map.loading = "lazy";
     map.referrerPolicy = "no-referrer-when-downgrade";
     document.getElementById("map-slot").appendChild(map);
@@ -268,7 +282,7 @@
     map.href = business.mapUrl;
     map.target = "_blank";
     map.rel = "noopener";
-    map.textContent = "Open Core Auto Repair in Google Maps";
+    map.textContent = "Open Elegance Goldsmith in Google Maps";
     document.getElementById("map-slot").appendChild(map);
   }
 
@@ -277,7 +291,7 @@
   const schema = document.getElementById("local-business-schema");
   schema.textContent = JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "AutoRepair",
+    "@type": "JewelryStore",
     name: business.name,
     telephone: business.phone,
     address: {

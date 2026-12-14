@@ -1,103 +1,97 @@
 const SITE = {
   site: {
-    id: "core-auto-repair",
-    name: "Core Auto Repair",
-    businessType: "automotive"
+    id: "elegance-goldsmith",
+    name: "Elegance Goldsmith",
+    businessType: "jewellery"
   },
   business: {
-    name: "Core Auto Repair",
-    phone: "780-860-0919",
+    name: "Elegance Goldsmith",
+    phone: "780-423-7929",
     address: {
-      street: "12843 58 St NW",
+      street: "10918 97 St NW",
       city: "Edmonton",
       province: "AB",
-      postalCode: "T5A 4X1",
+      postalCode: "T5H 2M5",
       country: "Canada"
     },
-    mapUrl: "https://www.google.com/maps/place/Core+Auto+Repair/",
-    directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=12843+58+St+NW,+Edmonton,+AB+T5A+4X1",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=10918+97+St+NW,+Edmonton,+AB+T5H+2M5",
+    directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=10918+97+St+NW,+Edmonton,+AB+T5H+2M5",
     email: null,
-    hoursStatus: "Business hours must be confirmed before publishing."
+    hoursStatus: ""
   },
   logoImage: "",
-  mapEmbedUrl: "https://www.google.com/maps?q=12843+58+St+NW,+Edmonton,+AB+T5A+4X1&z=15&output=embed",
+  mapEmbedUrl: "https://www.google.com/maps?q=10918+97+St+NW,+Edmonton,+AB+T5H+2M5&z=15&output=embed",
   design: {
-    theme: "industrial-professional",
+    theme: "editorial-atelier",
     colorScheme: {
-      primary: "#243D59",
-      primaryDeep: "#172B40",
-      secondary: "#F2D9A0",
-      background: "#F4F5F6",
-      surface: "#FFFFFF",
-      text: "#202832",
-      muted: "#687480",
-      mechanical: "#DCE8F0"
+      primary: "#28231F",
+      primaryDeep: "#28231F",
+      secondary: "#B69A68",
+      background: "#F5F1E9",
+      surface: "#FFFEFB",
+      text: "#28231F",
+      muted: "#A69D91",
+      mechanical: "#806744"
     }
   },
   fonts: {
-    googleFontsUrl: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+    googleFontsUrl: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
   },
   navigation: [
-    { label: "Home", destination: "#home" },
-    { label: "Services", destination: "#services" },
-    { label: "About", destination: "#about" },
+    { label: "Collections", destination: "#jewellery" },
+    { label: "Custom Design", destination: "#custom-design" },
+    { label: "Repairs", destination: "#jewellery" },
     { label: "Contact", destination: "#contact" }
   ],
   hero: {
-    eyebrow: "Independent automotive service",
-    heading: "Reliable Auto Repair. Straightforward Service.",
-    description: "Keeping your vehicle running with dependable automotive repair, maintenance and diagnostics.",
-    image: "images/workshop-hero.jpg",
-    primaryButton: { label: "Request a Service", destination: "#service-inquiry" },
-    secondaryButton: { label: "Call 780-860-0919", destination: "tel:+17808600919" }
+    eyebrow: "Independent jewellery atelier",
+    heading: "CRAFTED WITH MEANING. MADE TO LAST.",
+    description: "Custom jewellery, thoughtful craftsmanship and personal attention to every detail.",
+    image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1800&q=88",
+    primaryButton: { label: "Explore Custom Design", destination: "#custom-design" },
+    secondaryButton: { label: "Contact the Goldsmith", destination: "#service-inquiry" }
   },
-  trustFeatures: [
-    { title: "Honest Recommendations", description: "Clear explanations of what your vehicle needs." },
-    { title: "Fair, Straightforward Pricing", description: "A focus on reasonable pricing and transparency." },
-    { title: "Dependable Workmanship", description: "Attention to the actual problem and getting vehicles back on the road." }
-  ],
+  jewellery: {
+    eyebrow: "Jewellery & craftsmanship",
+    heading: "Made for a life well lived.",
+    description: "Personal attention, considered materials and work shaped by hand."
+  },
+  trustFeatures: [],
   services: [
-    { title: "General Automotive Repair", description: "General mechanical repair and service for the road ahead.", image: "images/general-repair.jpg" },
-    { title: "Vehicle Maintenance", description: "Routine maintenance to help keep your vehicle in dependable condition.", image: "images/maintenance.jpg" },
-    { title: "Diagnostics and Troubleshooting", description: "Help identifying vehicle problems and understanding what needs attention.", image: "images/diagnostics.jpg" },
-    { title: "Mechanical Repairs", description: "Mechanical repair and vehicle servicing based on the issue found.", image: "images/workshop.jpg" },
-    { title: "Work Vehicle Maintenance", description: "Maintenance inquiries for vehicles used for work. Contact us to discuss your needs.", image: "images/workshop-hero.jpg" }
+    { title: "Custom Jewellery", description: "Personalized jewellery design, engagement rings and wedding bands.", image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1000&q=88" },
+    { title: "Repairs & Restoration", description: "Resizing, stone setting, engraving and jewellery repair.", image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1000&q=88" },
+    { title: "Gemstones & Diamonds", description: "A selection of gemstones, diamonds and jewellery options.", image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=88" }
   ],
   about: {
-    eyebrow: "Inside the workshop",
-    heading: "Getting to the Root of the Problem.",
-    description: "Automotive problems aren't always straightforward. We believe in understanding what's happening with your vehicle and explaining the work that needs to be done.",
-    image: "images/workshop.jpg"
+    eyebrow: "The custom design experience",
+    heading: "A PIECE THAT IS YOURS.",
+    description: "Every piece begins with a conversation. Together, we consider proportion, stones and the small details that make a design personal.",
+    image: "https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?auto=format&fit=crop&w=1400&q=88",
+    buttonLabel: "Discuss a Custom Design",
+    buttonDestination: "#service-inquiry"
   },
   forms: {
     serviceInquiry: {
       enabled: true,
-      title: "What's Going on With Your Vehicle?",
-      description: "Tell us a little about your vehicle and what you're experiencing. Send us a service inquiry and we'll get back to you.",
-      submitLabel: "Send Service Inquiry",
+      title: "Begin a Conversation",
+      description: "Share a few details and an inquiry will be sent privately.",
+      submitLabel: "Send Appointment Inquiry",
       submission: {
         method: "POST",
         endpoint: "/api/forms/submit",
-        recipientEnv: "CORE_AUTO_REPAIR_EMAIL",
-        emailSubject: "New Service Inquiry - Core Auto Repair",
+        recipientEnv: "ELEGANCE_GOLDSMITH_EMAIL",
+        emailSubject: "New Appointment Inquiry - Elegance Goldsmith",
         sendCustomerConfirmation: false
       },
       fields: [
-        { name: "customerName", label: "Customer Name", type: "text", required: true },
-        { name: "email", label: "Email Address", type: "email", required: true },
-        { name: "phone", label: "Phone Number", type: "tel", required: true },
-        { name: "vehicleYear", label: "Vehicle Year", type: "text", required: true },
-        { name: "vehicleMake", label: "Vehicle Make", type: "text", required: true },
-        { name: "vehicleModel", label: "Vehicle Model", type: "text", required: true },
-        { name: "serviceCategory", label: "Service Category", type: "select", required: true, options: ["General Repair", "Vehicle Maintenance", "Diagnostics", "Mechanical Repair", "Work Vehicle Maintenance", "Other"] },
-        { name: "problemDescription", label: "Description of Problem", type: "textarea", required: true },
-        { name: "preferredContact", label: "Preferred Contact Method", type: "select", required: true, options: ["Phone", "Email"] },
-        { name: "preferredDate", label: "Preferred Appointment Date", type: "date", required: false },
-        { name: "additionalNotes", label: "Additional Notes", type: "textarea", required: false },
-        { name: "issueImage", label: "Photo of the Issue", type: "file", required: false, accept: "image/*" }
+        { name: "name", label: "Name", type: "text", required: true },
+        { name: "email", label: "Email", type: "email", required: true },
+        { name: "phone", label: "Phone", type: "tel", required: true },
+        { name: "inquiryType", label: "Inquiry Type", type: "select", required: true, options: ["Custom Jewellery", "Engagement / Wedding Rings", "Jewellery Repair", "Ring Resizing", "Gemstones / Diamonds", "Appraisal", "Other"] },
+        { name: "message", label: "Message", type: "textarea", required: true }
       ],
-      successMessage: "Your service inquiry has been received. We'll be in touch.",
-      errorMessage: "Unable to send your inquiry. Please call 780-860-0919."
+      successMessage: "Thank you. Your inquiry has been received.",
+      errorMessage: "Unable to send your inquiry. Please call 780-423-7929."
     }
   }
 };
