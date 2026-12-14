@@ -24,14 +24,14 @@ const SITE = {
   design: {
     theme: "editorial-atelier",
     colorScheme: {
-      primary: "#242321",
-      primaryDeep: "#242321",
-      secondary: "#A88B58",
+      primary: "#0B0B0B",
+      primaryDeep: "#0B0B0B",
+      secondary: "#C9A96A",
       background: "#F3F0E9",
-      surface: "#FFFEF8",
-      text: "#242321",
-      muted: "#B8B1A5",
-      mechanical: "#51483B"
+      surface: "#FFFFFF",
+      text: "#111111",
+      muted: "#77716A",
+      mechanical: "#8F743F"
     }
   },
   fonts: {

@@ -65,6 +65,8 @@
   root.style.setProperty("--text", colors.text);
   root.style.setProperty("--muted", colors.muted);
   root.style.setProperty("--mechanical", colors.mechanical);
+  root.style.setProperty("--black", colors.primary);
+  root.style.setProperty("--gold", colors.secondary);
 
   setText("brand-name", business.name);
   setText("footer-name", business.name);
@@ -117,7 +119,16 @@
   }
 
   setText("hero-eyebrow", SITE.hero.eyebrow);
-  setText("hero-heading", SITE.hero.heading);
+  const heroHeading = document.getElementById("hero-heading");
+  if (heroHeading) {
+    heroHeading.replaceChildren();
+    const headingParts = String(SITE.hero.heading).split(".");
+    headingParts.forEach((part, index) => {
+      if (!part.trim()) return;
+      heroHeading.appendChild(document.createTextNode(part.trim() + (index < headingParts.length - 2 ? "." : "")));
+      if (index === 0) heroHeading.appendChild(document.createElement("br"));
+    });
+  }
   setText("hero-description", SITE.hero.description);
   setImage("hero-image", SITE.hero.image, "Handcrafted gold ring with gemstone detail");
   const primary = document.getElementById("hero-primary");
