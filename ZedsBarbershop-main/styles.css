@@ -65,6 +65,7 @@ address { font-style: normal; }
 .text-link { display: inline-flex; gap: 14px; margin-top: 18px; padding-bottom: 6px; border-bottom: 2px solid var(--red); color: var(--white); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 
 .booking { display: grid; grid-template-columns: 38% 62%; background: var(--white); }
+.hero > .booking { grid-column: 1 / -1; width: 100%; }
 .booking-masthead { padding: 82px clamp(28px, 6vw, 82px); background: var(--red); color: var(--white); }
 .booking-masthead h2 { margin: 0 0 18px; font-family: var(--heading); font-size: clamp(58px, 6vw, 82px); line-height: .88; text-transform: uppercase; }
 .booking-masthead > p:not(.section-index):not(.confirmation-note) { max-width: 390px; }

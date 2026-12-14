@@ -63,6 +63,7 @@ address { font-style: normal; }
 .about-copy p { max-width: 520px; color: #D8DED9; }
 
 .booking { display: grid; grid-template-columns: 34% 66%; background: var(--charcoal); color: var(--white); }
+.hero > .booking { grid-column: 1 / -1; width: 100%; }
 .booking-heading { padding: 78px clamp(28px, 6vw, 82px); }
 .booking-heading h2 { margin: 0 0 18px; font-family: var(--heading); font-size: clamp(48px, 5vw, 66px); line-height: .95; text-transform: uppercase; }
 .booking-heading > p:not(.eyebrow):not(.booking-note) { max-width: 380px; color: #D2D1CB; }

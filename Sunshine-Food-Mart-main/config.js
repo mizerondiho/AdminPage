@@ -11,13 +11,11 @@ const SITE = {
   tagline: "Fried chicken, spuds and everyday essentials",
   logoImage: "images/icon.jpg",                                   // e.g. "images/logo.png"
 
-  phone: "(780)456-8946",                         // TODO: real phone number
-  address: ["144 Ave NW", "Edmonton, Alberta  T5C 2R4"], // TODO: finish the address
+  phone: "(780)456-8946",
+  address: ["144 Ave NW", "Edmonton, Alberta  T5C 2R4"],
 
-  hours: [                                         // TODO: real opening hours
-    { days: "Monday – Friday", time: "7:30 AM – 10:00 PM" },
-    { days: "Saturday",        time: "8:00 AM – 10:00 PM" },
-    { days: "Sunday",          time: "8:00 AM – 10:00 PM" },
+  hours: [
+    { days: "Monday – Sunday", time: "Call for today's hours" },
   ],
 
   links: {

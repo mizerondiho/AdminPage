@@ -259,6 +259,10 @@
 
   setText("year", new Date().getFullYear());
 
+  const hero = document.querySelector(".hero");
+  const booking = document.getElementById("booking");
+  if (hero && booking) hero.appendChild(booking);
+
   const menuToggle = document.getElementById("menu-toggle");
   const nav = document.getElementById("main-nav");
   if (menuToggle && nav) {
