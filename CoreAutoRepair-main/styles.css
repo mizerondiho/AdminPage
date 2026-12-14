@@ -38,6 +38,7 @@ address { font-style: normal; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(36,35,33,.78) 0%, rgba(36,35,33,.42) 38%, rgba(36,35,33,.04) 72%); pointer-events: none; }
 .hero-photo { position: absolute; inset: 0 0 0 22%; }
 .hero-photo img { height: 100%; object-fit: cover; object-position: 58% 50%; filter: saturate(.72) contrast(.92); }
+.hero-photo img { transform: scale(1.01); }
 .hero-copy { position: absolute; z-index: 2; left: max(32px, calc((100vw - 1240px)/2)); bottom: clamp(70px, 10vh, 118px); width: min(710px, 58vw); }
 .eyebrow { margin: 0 0 17px; color: var(--gold); font-size: 9px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; }
 .hero .eyebrow { color: #D1C09F; }
@@ -64,7 +65,9 @@ address { font-style: normal; }
 .service-card:nth-child(2) { grid-column: 9 / span 4; margin-top: 110px; }
 .service-card:nth-child(3) { grid-column: 2 / span 4; margin-top: -10px; }
 .service-card:nth-child(4) { grid-column: 7 / span 5; margin-top: 72px; }
-.service-card img { height: 520px; margin-top: 16px; object-fit: cover; filter: saturate(.76) contrast(.94); }
+.service-card { overflow: hidden; }
+.service-card img { height: 520px; margin-top: 16px; object-fit: cover; filter: saturate(.76) contrast(.94); transition: transform 700ms cubic-bezier(.2,.65,.25,1), filter 700ms ease; }
+.service-card:hover img { transform: scale(1.018); filter: saturate(.82) contrast(.96); }
 .service-card:nth-child(2) img { height: 390px; }
 .service-card:nth-child(3) img { height: 300px; }
 .service-card:nth-child(4) img { height: 330px; }

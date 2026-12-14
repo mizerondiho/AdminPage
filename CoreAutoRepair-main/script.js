@@ -151,7 +151,7 @@
   serviceGrid.replaceChildren();
   (SITE.services || []).forEach(service => {
     const card = document.createElement("article");
-    card.className = "service-card";
+    card.className = "service-card" + (service.layout ? " service-card-" + service.layout : "");
     const image = document.createElement("img");
     image.src = service.image;
     image.alt = service.title;

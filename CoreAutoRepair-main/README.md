@@ -19,3 +19,7 @@ No operating hours are displayed.
 The form is configured to POST to `/api/forms/submit` and expects the server
 to use the `ELEGANCE_GOLDSMITH_EMAIL` environment variable. The frontend never
 contains or exposes the recipient email or provider credentials.
+
+The deployment backend must validate required fields, reject the honeypot
+submission, apply spam/rate-limiting controls and safely process optional image
+uploads. No message data or recipient credentials are stored in the frontend.
