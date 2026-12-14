@@ -2,6 +2,8 @@
   "use strict";
   if (typeof SITE === "undefined") return;
 
+  document.documentElement.classList.add("js-reveal");
+
   const business = SITE.business;
   const inquiry = SITE.forms.serviceInquiry;
   document.title = business.name + " | Edmonton Fine Jewellery";
@@ -165,14 +167,19 @@
     serviceGrid.appendChild(card);
   });
 
-  setText("about-eyebrow", SITE.about.eyebrow);
-  setText("about-heading", SITE.about.heading);
-  setText("about-description", SITE.about.description);
-  setImage("about-image", SITE.about.image, "Jewellery-making tools and gemstone design");
-  const aboutButton = document.getElementById("about-button");
-  if (aboutButton) {
-    aboutButton.textContent = SITE.about.buttonLabel;
-    aboutButton.href = SITE.about.buttonDestination;
+  setText("workshop-eyebrow", SITE.workshop.eyebrow);
+  setText("workshop-heading", SITE.workshop.heading);
+  setText("workshop-description", SITE.workshop.description);
+  setImage("workshop-image", SITE.workshop.image, "Close-up jewellery-making and goldsmith work");
+
+  setText("heirloom-eyebrow", SITE.heirloom.eyebrow);
+  setText("heirloom-heading", SITE.heirloom.heading);
+  setText("heirloom-description", SITE.heirloom.description);
+  setImage("heirloom-image", SITE.heirloom.image, "Heirloom jewellery redesigned into a new piece");
+  const heirloomButton = document.getElementById("heirloom-button");
+  if (heirloomButton) {
+    heirloomButton.textContent = SITE.heirloom.buttonLabel;
+    heirloomButton.href = SITE.heirloom.buttonDestination;
   }
 
   setText("inquiry-title", inquiry.title);
@@ -318,5 +325,21 @@
         mainNav.classList.remove("open");
       });
     });
+  }
+
+  if ("IntersectionObserver" in window) {
+    const revealTargets = document.querySelectorAll(".services,.workshop,.heirloom,.service-inquiry,.contact");
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealTargets.forEach(target => revealObserver.observe(target));
+  } else {
+    document.querySelectorAll(".services,.workshop,.heirloom,.service-inquiry,.contact")
+      .forEach(target => target.classList.add("is-visible"));
   }
 })();

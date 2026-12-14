@@ -24,58 +24,65 @@ const SITE = {
   design: {
     theme: "editorial-atelier",
     colorScheme: {
-      primary: "#28231F",
-      primaryDeep: "#28231F",
-      secondary: "#B69A68",
-      background: "#F5F1E9",
-      surface: "#FFFEFB",
-      text: "#28231F",
-      muted: "#A69D91",
-      mechanical: "#806744"
+      primary: "#242321",
+      primaryDeep: "#242321",
+      secondary: "#A88B58",
+      background: "#F3F0E9",
+      surface: "#FFFEF8",
+      text: "#242321",
+      muted: "#B8B1A5",
+      mechanical: "#51483B"
     }
   },
   fonts: {
     googleFontsUrl: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
   },
   navigation: [
-    { label: "Collections", destination: "#jewellery" },
-    { label: "Custom Design", destination: "#custom-design" },
-    { label: "Repairs", destination: "#jewellery" },
+    { label: "Craft", destination: "#jewellery" },
+    { label: "Workshop", destination: "#workshop" },
+    { label: "Inquire", destination: "#service-inquiry" },
     { label: "Contact", destination: "#contact" }
   ],
   hero: {
-    eyebrow: "Independent jewellery atelier",
-    heading: "CRAFTED WITH MEANING. MADE TO LAST.",
-    description: "Custom jewellery, thoughtful craftsmanship and personal attention to every detail.",
+    eyebrow: "Elegance Goldsmith · Edmonton",
+    heading: "MADE WITH PRECISION. KEPT FOR A LIFETIME.",
+    description: "Thoughtful craftsmanship, custom jewellery and careful restoration for the pieces that matter most.",
     image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1800&q=88",
-    primaryButton: { label: "Explore Custom Design", destination: "#custom-design" },
+    primaryButton: { label: "Explore Our Craft", destination: "#jewellery" },
     secondaryButton: { label: "Contact the Goldsmith", destination: "#service-inquiry" }
   },
   jewellery: {
-    eyebrow: "Jewellery & craftsmanship",
-    heading: "Made for a life well lived.",
-    description: "Personal attention, considered materials and work shaped by hand."
+    eyebrow: "Craftsmanship & services",
+    heading: "The work begins with purpose.",
+    description: "Each piece is considered individually, from the first proportion to the final finish."
   },
   trustFeatures: [],
   services: [
-    { title: "Custom Jewellery", description: "Personalized jewellery design, engagement rings and wedding bands.", image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1000&q=88" },
-    { title: "Repairs & Restoration", description: "Resizing, stone setting, engraving and jewellery repair.", image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1000&q=88" },
-    { title: "Gemstones & Diamonds", description: "A selection of gemstones, diamonds and jewellery options.", image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=88" }
+    { title: "Custom Jewellery", description: "Personalized jewellery design and custom engagement and wedding rings.", image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=88", layout: "large" },
+    { title: "Jewellery Repair", description: "Careful repair, restoration, resizing and maintenance.", image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1000&q=88", layout: "portrait" },
+    { title: "Gemstones & Diamonds", description: "Precious gemstones, diamonds and considered stone settings.", image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=88", layout: "compact" },
+    { title: "Appraisals & Engraving", description: "Jewellery appraisal and personal engraving services.", image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=88", layout: "compact" }
   ],
-  about: {
-    eyebrow: "The custom design experience",
-    heading: "A PIECE THAT IS YOURS.",
-    description: "Every piece begins with a conversation. Together, we consider proportion, stones and the small details that make a design personal.",
+  workshop: {
+    eyebrow: "At the bench",
+    heading: "BEHIND EVERY PIECE IS THE CRAFT.",
+    description: "Close attention guides every stage: setting, polishing, goldwork and the final inspection.",
     image: "https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?auto=format&fit=crop&w=1400&q=88",
-    buttonLabel: "Discuss a Custom Design",
-    buttonDestination: "#service-inquiry"
+  },
+  heirloom: {
+    eyebrow: "Heirloom redesign",
+    heading: "New form. Familiar meaning.",
+    description: "Existing jewellery and sentimental materials can be reworked into a piece made for the next chapter.",
+    buttonLabel: "Discuss a Redesign",
+    buttonDestination: "#service-inquiry",
+    image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1200&q=88"
   },
   forms: {
     serviceInquiry: {
       enabled: true,
-      title: "Begin a Conversation",
-      description: "Share a few details and an inquiry will be sent privately.",
-      submitLabel: "Send Appointment Inquiry",
+      title: "HAVE SOMETHING IN MIND?",
+      description: "Share a few details below. Your inquiry will be sent privately.",
+      submitLabel: "Send Custom Inquiry",
       submission: {
         method: "POST",
         endpoint: "/api/forms/submit",
@@ -86,9 +93,10 @@ const SITE = {
       fields: [
         { name: "name", label: "Name", type: "text", required: true },
         { name: "email", label: "Email", type: "email", required: true },
-        { name: "phone", label: "Phone", type: "tel", required: true },
-        { name: "inquiryType", label: "Inquiry Type", type: "select", required: true, options: ["Custom Jewellery", "Engagement / Wedding Rings", "Jewellery Repair", "Ring Resizing", "Gemstones / Diamonds", "Appraisal", "Other"] },
-        { name: "message", label: "Message", type: "textarea", required: true }
+        { name: "phone", label: "Phone", type: "tel", required: false },
+        { name: "inquiryType", label: "Inquiry Type", type: "select", required: true, options: ["Custom jewellery", "Repair", "Resizing", "Appraisal", "Other"] },
+        { name: "description", label: "Description of the Project", type: "textarea", required: true },
+        { name: "projectImage", label: "Project Image", type: "file", required: false, accept: "image/*" }
       ],
       successMessage: "Thank you. Your inquiry has been received.",
       errorMessage: "Unable to send your inquiry. Please call 780-423-7929."

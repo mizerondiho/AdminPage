@@ -1,14 +1,13 @@
 # Elegance Goldsmith
 
-Independent Edmonton fine-jewellery atelier website built as a standalone child site.
+Independent Edmonton fine-jewellery atelier website built as a standalone H-Webs child site.
 
 ## Files
 
 - `index.html` — semantic page structure
-- `config.js` — business content, theme, navigation, services and form configuration
+- `config.js` — business content, services, imagery and inquiry configuration
 - `script.js` — configuration-driven rendering and form submission
-- `styles.css` — responsive desktop, tablet and mobile styles
-- `images/` — existing replaceable image directory
+- `styles.css` — editorial, responsive atelier presentation
 
 ## Configuration
 
