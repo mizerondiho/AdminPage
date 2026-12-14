@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eastside Barbershop | Edmonton Neighbourhood Barber</title>
+  <meta name="description" content="Eastside Barbershop offers straightforward barbering, clean fades and friendly service in Edmonton. Call 587-524-3278.">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js"></script>
+</head>
+<body>
+  <header class="header" id="home">
+    <a class="brand" href="#home"><strong id="brand-wordmark"></strong><span id="brand-descriptor"></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#location">Location</a>
+    </nav>
+    <a class="call-button" data-phone>Call the Shop</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-eyebrow"></p>
+        <h1 id="hero-title"><span id="hero-line1"></span><span id="hero-line2"></span></h1>
+        <p id="hero-text"></p>
+        <div class="hero-actions"><a class="button button-primary" data-maps target="_blank" rel="noopener">Find the Shop</a><a class="button button-light" data-phone>Call 587-524-3278</a></div>
+      </div>
+      <div class="hero-photo"><img id="hero-image" src="" alt="Barber working with a customer"></div>
+      <span class="hero-marker" aria-hidden="true"></span>
+    </section>
+
+    <section class="services" id="services">
+      <header class="services-heading">
+        <p class="eyebrow" id="offers-eyebrow"></p>
+        <h2 id="offers-title"></h2>
+        <p id="offers-subtitle"></p>
+      </header>
+      <div class="service-grid" id="offer-grid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-photo"><img id="about-image" src="" alt="Eastside Barbershop interior or barber at work"></div>
+      <div class="about-copy"><p class="eyebrow" id="about-eyebrow"></p><h2 id="about-title"></h2><div id="about-text"></div></div>
+    </section>
+
+    <section class="experience" aria-label="Eastside experience">
+      <div class="experience-rule"></div>
+      <div class="feature-grid" id="feature-grid"></div>
+    </section>
+
+    <section class="gallery-strip" aria-label="Eastside gallery">
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section class="cta">
+      <div class="cta-copy"><p class="eyebrow light">Eastside Barbershop</p><h2>Come In for a Cleanup.</h2><p>Need a fresh cut? Give Eastside Barbershop a call or come find us on 118 Avenue.</p></div>
+      <div class="cta-actions"><a class="button button-orange" data-phone>Call the Shop</a><a class="button button-outline-light" data-maps target="_blank" rel="noopener">Get Directions</a></div>
+    </section>
+
+    <section class="location" id="location">
+      <div class="location-details">
+        <p class="eyebrow" id="location-eyebrow">Come see us</p><h2>Find Us on 118 Avenue.</h2>
+        <address id="address"></address><a class="location-phone" data-phone></a>
+        <p class="hours-note">Please call ahead to confirm today's hours.</p>
+        <div class="hours" id="hours"></div>
+      </div>
+      <div class="map"><iframe id="map" title="Map showing Eastside Barbershop" loading="lazy" referrerpolicy="no-referrer-downgrade"></iframe></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><strong id="footer-wordmark"></strong><span id="footer-descriptor"></span></div>
+    <address id="footer-address"></address>
+    <nav aria-label="Footer navigation"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#location">Location</a></nav>
+    <div><a data-phone></a><a data-maps target="_blank" rel="noopener">Directions</a></div>
+    <p class="copyright">© <span id="year"></span> Eastside Barbershop. All rights reserved.</p>
+  </footer>
+  <nav class="mobile-actions" aria-label="Quick actions"><a data-phone>Call</a><a data-maps target="_blank" rel="noopener">Directions</a></nav>
+  <script src="./script.js"></script>
+  <script src="./demo-booking.js"></script>
+</body>
+</html>

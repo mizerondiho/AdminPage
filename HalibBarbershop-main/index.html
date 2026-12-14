@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HALIB BARBERSHOP & SUPPLIES.LTD | Edmonton Hair Services</title>
+<meta name="description" content="Professional hair services and barbering supplies at HALIB in Edmonton. Call 780-680-6488.">
+<link rel="stylesheet" href="./styles.css"><script src="./config.js"></script>
+</head>
+<body>
+<header class="header" id="home">
+ <a class="brand" href="#home"><strong id="brand-wordmark"></strong><span id="brand-descriptor"></span></a>
+ <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span></button>
+ <nav class="main-nav" id="main-nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#supplies">Supplies</a><a href="#about">About</a><a href="#location">Location</a></nav>
+ <a class="call-button" data-phone>Call HALIB</a>
+</header>
+<main>
+ <section class="hero">
+  <div class="hero-copy"><p class="eyebrow" id="hero-eyebrow"></p><h1 id="hero-title"><span id="hero-line1"></span><span id="hero-line2"></span></h1><p id="hero-text"></p><div><a class="button button-primary" href="#services">Explore Services</a><a class="button button-outline" data-maps target="_blank" rel="noopener">Find HALIB</a></div></div>
+  <div class="hero-photo"><img id="hero-image" src="" alt="Hair professional working with a client"></div>
+ </section>
+
+ <section class="duo" aria-label="HALIB hair services and supplies">
+  <article class="duo-panel duo-services"><div><p class="eyebrow light">Hair Services</p><h2>The Art of Hair.</h2><p>From barbering and fades to styling, colouring, and other hair services, find the care and attention your look deserves.</p><a href="#services">Explore Services →</a></div></article>
+  <article class="duo-panel duo-supplies"><img id="supplies-panel-image" src="" alt="Professional hair and grooming supplies"><div><p class="eyebrow light" id="supplies-eyebrow"></p><h2 id="supplies-panel-title"></h2><p id="supplies-panel-description"></p><a data-phone id="supplies-panel-button"></a></div></article>
+ </section>
+
+ <section class="services" id="services"><header><p class="eyebrow" id="offers-eyebrow"></p><h2 id="offers-title"></h2><p id="offers-subtitle"></p></header><div class="service-grid" id="offer-grid"></div></section>
+
+ <section class="supplies" id="supplies"><div class="supplies-copy"><p class="eyebrow" id="supplies-eyebrow-copy"></p><h2 id="supplies-title"></h2><p id="supplies-description"></p><a class="button button-primary" data-phone id="supplies-button"></a></div><div class="supplies-photo"><img id="supplies-image" src="" alt="Professional barbering and hair products"></div></section>
+
+ <section class="about" id="about"><div class="about-photo"><img id="about-image" src="" alt="HALIB professional salon interior"></div><div class="about-copy"><p class="eyebrow" id="about-eyebrow"></p><h2 id="about-title"></h2><div id="about-text"></div></div></section>
+
+ <section class="cta"><div><p class="eyebrow light">Visit HALIB</p><h2 id="cta-title"></h2><p id="cta-text"></p></div><div class="cta-actions"><a class="button button-brass" data-phone id="cta-button"></a><a class="button button-outline-light" data-maps target="_blank" rel="noopener">Get Directions</a></div></section>
+
+ <section class="location" id="location"><div class="location-copy"><p class="eyebrow">Come see us</p><h2>Find Us on 118 Avenue.</h2><address id="address"></address><a class="location-phone" data-phone></a><div class="hours" id="hours"></div></div><div class="map"><iframe id="map" title="Map showing HALIB" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
+</main>
+<footer class="footer"><div><strong id="footer-wordmark"></strong><span id="footer-descriptor"></span></div><address id="footer-address"></address><nav aria-label="Footer navigation"><a href="#home">Home</a><a href="#services">Services</a><a href="#supplies">Supplies</a><a href="#about">About</a><a href="#location">Location</a></nav><div class="footer-links"><a data-phone></a><a data-maps target="_blank" rel="noopener">Directions</a></div><p class="copyright">© <span id="year"></span> HALIB Barbershop & Supplies.Ltd. All rights reserved.</p></footer>
+<nav class="mobile-actions" aria-label="Quick actions"><a data-phone>Call</a><a data-maps target="_blank" rel="noopener">Directions</a></nav>
+<script src="./script.js"></script>
+<script src="./demo-booking.js"></script>
+</body>
+</html>
