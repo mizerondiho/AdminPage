@@ -70,11 +70,4 @@
   toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",open)});
   nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false")}));
 
-  if(SITE.theme?.palettes?.length){
-    const panel=el("div","palette-panel");panel.style.cssText="position:fixed;right:14px;bottom:72px;z-index:70;display:none;gap:6px;padding:8px;background:var(--surface);box-shadow:0 8px 24px rgb(0 0 0 / 15%)";
-    const trigger=el("button","");trigger.type="button";trigger.textContent="Palette";trigger.style.cssText="position:fixed;right:14px;bottom:14px;z-index:71;border:0;padding:10px;background:var(--red-700);color:var(--surface);font:700 11px system-ui";
-    trigger.addEventListener("click",()=>panel.style.display=panel.style.display==="none"?"flex":"none");
-    SITE.theme.palettes.forEach(palette=>{const button=el("button","");button.type="button";button.title=palette.name;button.style.cssText="width:32px;height:32px;border:2px solid var(--surface);border-radius:50%;background:"+palette.primary;button.addEventListener("click",()=>{applyTheme(palette);try{localStorage.setItem("saidi-palette",palette.name)}catch(e){}});panel.append(button)});
-    document.body.append(panel,trigger);
-  }
 })();

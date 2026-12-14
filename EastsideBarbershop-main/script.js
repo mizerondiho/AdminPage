@@ -74,23 +74,4 @@
   toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",open)});
   nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false")}));
 
-  if(SITE.theme?.palettes?.length){
-    const panel=document.createElement("div");
-    panel.className="palette-panel";
-    panel.setAttribute("aria-label","Color palettes");
-    panel.style.cssText="position:fixed;right:16px;bottom:72px;z-index:70;display:none;gap:6px;padding:8px;border:1px solid #ddd;background:var(--surface);box-shadow:0 8px 24px rgb(0 0 0 / 12%)";
-    const trigger=document.createElement("button");
-    trigger.type="button";trigger.textContent="Palette";trigger.setAttribute("aria-label","Choose color palette");
-    trigger.style.cssText="position:fixed;right:16px;bottom:16px;z-index:71;border:0;padding:10px 12px;background:var(--red-700);color:var(--surface);font:700 12px var(--font-body)";
-    trigger.addEventListener("click",()=>panel.style.display=panel.style.display==="none"?"flex":"none");
-    SITE.theme.palettes.forEach(palette=>{
-      const button=document.createElement("button");button.type="button";button.title=palette.name;button.setAttribute("aria-label",palette.name);
-      button.style.cssText="width:34px;height:34px;border:2px solid var(--surface);border-radius:50%;background:"+palette.primary;
-      button.addEventListener("click",()=>{applyTheme(palette);try{localStorage.setItem("eastside-palette",palette.name)}catch(e){}});
-      panel.append(button);
-    });
-    document.body.append(panel,trigger);
-  }
-  const saved=(()=>{try{return localStorage.getItem("eastside-palette")}catch(e){return null}})();
-  if(saved){const palette=SITE.theme.palettes.find(p=>p.name===saved);if(palette)applyTheme(palette)}
 })();

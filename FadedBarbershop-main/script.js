@@ -36,45 +36,7 @@
     });
   }
 
-  const themePanel = $("#theme-panel");
-  const themeToggle = $("#theme-toggle");
-  const palettes = SITE.theme && Array.isArray(SITE.theme.palettes) ? SITE.theme.palettes : [];
-  let activeTheme = palettes.find(palette => palette.name === (SITE.theme && SITE.theme.activePalette)) || SITE.theme;
-
-  function buildThemePanel() {
-    if (!themePanel || !palettes.length) return;
-    themePanel.replaceChildren();
-    palettes.forEach(palette => {
-      const button = el("button", "theme-swatch");
-      button.type = "button";
-      button.setAttribute("aria-label", palette.name);
-      button.style.setProperty("--swatch-primary", palette.primary);
-      button.style.setProperty("--swatch-secondary", palette.secondary);
-      button.append(el("span", "", ""), el("span", "theme-name", palette.name));
-      button.addEventListener("click", () => {
-        activeTheme = palette;
-        applyTheme(palette);
-        themePanel.hidden = true;
-        if (themeToggle) themeToggle.setAttribute("aria-expanded", "false");
-        try { localStorage.setItem("lucky7-theme", palette.name); } catch (_) {}
-      });
-      themePanel.appendChild(button);
-    });
-  }
-
-  try {
-    const savedTheme = localStorage.getItem("lucky7-theme");
-    if (savedTheme) activeTheme = palettes.find(palette => palette.name === savedTheme) || activeTheme;
-  } catch (_) {}
-
-  applyTheme(activeTheme);
-  buildThemePanel();
-  if (themeToggle && themePanel) {
-    themeToggle.addEventListener("click", () => {
-      themePanel.hidden = !themePanel.hidden;
-      themeToggle.setAttribute("aria-expanded", String(!themePanel.hidden));
-    });
-  }
+  applyTheme(SITE.theme);
 
   // Puts an <img> inside a slot only when a path is given; otherwise the slot stays empty.
   function fillSlot(slot, path, alt) {
